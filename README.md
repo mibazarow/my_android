@@ -61,6 +61,11 @@ Android-S делает для Android-телефонов ровно то же, �
 перетащил в «Программы», запустил. Никакого Homebrew, никаких `brew install`
 на целевой машине, никаких зависимостей и настроек.
 
+<div align="center">
+  <img src="docs/screens/mirror.jpg" width="420" alt="Android-S: экран телефона в окне на Mac">
+  <p><sub>Экран телефона в окне Android-S — прямо на рабочем столе Mac</sub></p>
+</div>
+
 ---
 
 ## Возможности
