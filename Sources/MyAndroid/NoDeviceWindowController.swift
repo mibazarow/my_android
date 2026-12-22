@@ -40,7 +40,7 @@ final class NoDeviceWindowController: NSWindowController {
             backing: .buffered,
             defer: false
         )
-        window.title = "My Android"
+        window.title = "Android-S"
         window.center()
         window.isReleasedWhenClosed = false
         self.init(window: window)

@@ -71,11 +71,11 @@ enum ScreenshotService {
         return url
     }
 
-    /// `MyAndroid_2026-11-10_15-42-07.png`
+    /// `Android-S_2026-11-10_15-42-07.png`
     private static func fileName(suffix: Int? = nil) -> String {
         let formatter = DateFormatter()
         formatter.dateFormat = "yyyy-MM-dd_HH-mm-ss"
         let tail = suffix.map { "_\($0)" } ?? ""
-        return "MyAndroid_\(formatter.string(from: Date()))\(tail).png"
+        return "Android-S_\(formatter.string(from: Date()))\(tail).png"
     }
 }

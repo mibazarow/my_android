@@ -74,7 +74,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
         item.button?.image = StatusIcon.image()
         item.button?.image?.isTemplate = true
-        item.button?.toolTip = "My Android"
+        item.button?.toolTip = "Android-S"
 
         let menu = NSMenu()
         menu.delegate = self
@@ -276,20 +276,20 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         let connected = controller.readyDevice != nil
         let symbol = connected ? "iphone.gen3" : "iphone.slash"
 
-        let image = NSImage(systemSymbolName: symbol, accessibilityDescription: "My Android")
-            ?? NSImage(systemSymbolName: "iphone", accessibilityDescription: "My Android")
+        let image = NSImage(systemSymbolName: symbol, accessibilityDescription: "Android-S")
+            ?? NSImage(systemSymbolName: "iphone", accessibilityDescription: "Android-S")
         image?.isTemplate = true
         button.image = image
 
         switch controller.state {
         case .running:
-            button.toolTip = "My Android — зеркалирование активно"
+            button.toolTip = "Android-S — зеркалирование активно"
         case .waitingForDevice:
-            button.toolTip = "My Android — телефон не подключён"
+            button.toolTip = "Android-S — телефон не подключён"
         case .idle:
-            button.toolTip = "My Android — остановлено"
+            button.toolTip = "Android-S — остановлено"
         case .failed(let message):
-            button.toolTip = "My Android — \(message)"
+            button.toolTip = "Android-S — \(message)"
         }
     }
 
@@ -476,10 +476,10 @@ extension AppDelegate: UNUserNotificationCenterDelegate {
 enum StatusIcon {
 
     static func image() -> NSImage {
-        if let symbol = NSImage(systemSymbolName: "iphone.gen3", accessibilityDescription: "My Android") {
+        if let symbol = NSImage(systemSymbolName: "iphone.gen3", accessibilityDescription: "Android-S") {
             return symbol
         }
-        if let symbol = NSImage(systemSymbolName: "iphone", accessibilityDescription: "My Android") {
+        if let symbol = NSImage(systemSymbolName: "iphone", accessibilityDescription: "Android-S") {
             return symbol
         }
 

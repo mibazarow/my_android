@@ -1,12 +1,12 @@
 #!/bin/bash
-# Сборка My Android.app из исходников.
+# Сборка Android-S.app из исходников.
 # Использование: ./build.sh [--run]
 set -euo pipefail
 
 cd "$(dirname "$0")"
 
-APP_NAME="My Android"
-EXEC_NAME="MyAndroid"
+APP_NAME="Android-S"
+EXEC_NAME="Android-S"
 BUILD_DIR="build"
 APP_DIR="$BUILD_DIR/$APP_NAME.app"
 CONTENTS="$APP_DIR/Contents"

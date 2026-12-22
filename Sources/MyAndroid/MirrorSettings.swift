@@ -31,7 +31,11 @@ struct MirrorSettings: Codable, Equatable {
             "--max-fps", String(Self.maxFPS),
             "--video-codec", Self.videoCodec,
             "--stay-awake",
-            "--stay-awake",
+            // Звук с телефона не захватываем и не пересылаем на Mac.
+            // Иначе scrcpy забирает аудиовыход телефона (AudioRecord с
+            // REMOTE_SUBMIX), и звук на самом телефоне пропадает.
+            // Музыка, видео и звонки должны играть как обычно, на телефоне.
+            "--no-audio",
             // Текст с клавиатуры Mac уходит в телефон текстовым событием,
             // а не скан-кодом. Иначе Android подставляет символ по своей
             // US-раскладке, и кириллица теряется. В режиме TEXT буквы,
@@ -47,7 +51,7 @@ struct MirrorSettings: Codable, Equatable {
             // шорткатов (LAlt) scrcpy включает сам, отдельной строки не нужно.
 
             // Заголовок окна — чтобы в списке окон было понятно, что это телефон.
-            "--window-title", "My Android",
+            "--window-title", "Android-S",
             // Куда scrcpy кладёт файлы, перетащенные на окно телефона.
             // Download предсказуем: его видно в любом файловом менеджере.
             "--push-target", "/sdcard/Download/",

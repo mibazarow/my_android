@@ -5,7 +5,7 @@ import Foundation
 /// Раньше вывод scrcpy уходил в `Pipe()`, который никто не читал. За долгую
 /// сессию буфер трубы (64 КБ) переполняется, и scrcpy зависает на записи
 /// в лог. Здесь трубы постоянно вычитываются, а текст складывается в
-/// `~/Library/Logs/MyAndroid/scrcpy.log` — его можно открыть из меню.
+/// `~/Library/Logs/Android-S/scrcpy.log` — его можно открыть из меню.
 enum MirrorLog {
 
     static var fileURL: URL {
@@ -14,7 +14,7 @@ enum MirrorLog {
                 .appendingPathComponent("Library", isDirectory: true)
         return base
             .appendingPathComponent("Logs", isDirectory: true)
-            .appendingPathComponent("MyAndroid", isDirectory: true)
+            .appendingPathComponent("Android-S", isDirectory: true)
             .appendingPathComponent("scrcpy.log")
     }
 
